@@ -47,7 +47,14 @@ This is a demo project of Bootstrap Grid.
 
 ## 📸 This is Band template screenshot
 
-![Grid Example](https://raw.githubusercontent.com/yashpalchaudhary/html-templates-using-bootstrap/refs/heads/main/SummerHoliday/Screenshot%202025-08-01%20203527.png)
+![Grid Example](https://raw.githubusercontent.com/yashpalchaudhary/html-template-using-normal-custom-or-float-css/refs/heads/main/Band/Screenshot%202025-08-01%20164057.png)
+
+
+## 📸 This is City template screenshot
+
+![Grid Example](https://raw.githubusercontent.com/yashpalchaudhary/html-template-using-normal-custom-or-float-css/refs/heads/main/City/Screenshot%202025-08-05%20221022.png)
+
+
 
 
 ## 📸 This is DailyPing template screenshot
@@ -56,19 +63,25 @@ This is a demo project of Bootstrap Grid.
 
 
 
+## 📸 This is Loginfrom template screenshot
+
+![Grid Example](https://raw.githubusercontent.com/yashpalchaudhary/html-template-using-normal-custom-or-float-css/refs/heads/main/Login%20form/Screenshot%202025-08-05%20221813.png)
+
 
 
 ## 📸 This is Gallery template screenshot
 
-![Grid Example]()
+![Grid Example](https://raw.githubusercontent.com/yashpalchaudhary/html-template-using-normal-custom-or-float-css/refs/heads/main/gallery/Screenshot%202025-08-05%20221458.png)
+
+
+
+## 📸 This is Jeans template screenshot
+
+![Grid Example](https://raw.githubusercontent.com/yashpalchaudhary/html-template-using-normal-custom-or-float-css/refs/heads/main/jeans/Screenshot%202025-08-01%20141354.png)
 
 
 
 
-
-## 📸 This is Loginfrom template screenshot
-
-![Grid Example]()
 
 
 
@@ -76,7 +89,7 @@ This is a demo project of Bootstrap Grid.
 
 ## 📸 This is Mywebsite template screenshot
 
-![Grid Example]()
+![Grid Example](https://raw.githubusercontent.com/yashpalchaudhary/html-template-using-normal-custom-or-float-css/refs/heads/main/My%20Website/Screenshot%202025-08-05%20222001.png)
 
 
 
@@ -84,14 +97,14 @@ This is a demo project of Bootstrap Grid.
 
 ## 📸 This is Rem1 template screenshot
 
-![Grid Example]()
+![Grid Example](https://raw.githubusercontent.com/yashpalchaudhary/html-template-using-normal-custom-or-float-css/refs/heads/main/rem1/Screenshot%202025-08-05%20222102.png)
 
 
 
 
 ## 📸 This is  Responsivetable  template screenshot
 
-![Grid Example]()
+![Grid Example](https://raw.githubusercontent.com/yashpalchaudhary/html-template-using-normal-custom-or-float-css/refs/heads/main/responsivetable/Screenshot%202025-08-05%20222250.png)
 
 
 
@@ -99,7 +112,7 @@ This is a demo project of Bootstrap Grid.
 
 ## 📸 This is SummerHoliday template screenshot
 
-![Grid Example]()
+![Grid Example](https://raw.githubusercontent.com/yashpalchaudhary/html-template-using-normal-custom-or-float-css/refs/heads/main/Summer%20Holiday/Screenshot%202025-08-05%20222559.png)
 
 
 
@@ -107,13 +120,21 @@ This is a demo project of Bootstrap Grid.
 
 ## 📸 This is SummerHoliday 2 template screenshot
 
-![Grid Example]()
+![Grid Example](https://raw.githubusercontent.com/yashpalchaudhary/html-template-using-normal-custom-or-float-css/refs/heads/main/Summer%20Holiday2/Screenshot%202025-08-01%20205116.png)
+
+
+## 📸 This is homeworknav template screenshot
+
+![Grid Example](https://raw.githubusercontent.com/yashpalchaudhary/html-template-using-normal-custom-or-float-css/refs/heads/main/homeworknav/Screenshot%202025-08-05%20221634.png)
+
+
+
 
 
 
 ## 📸 This is Weekly Ping template screenshot
 
-![Grid Example]()
+![Grid Example](https://raw.githubusercontent.com/yashpalchaudhary/html-template-using-normal-custom-or-float-css/refs/heads/main/Weekly%20Ping/Screenshot%202025-08-05%20224152.png)
 
 
 
